@@ -7,4 +7,4 @@ for a, b in zip(path, path[1:]):
     total_distance += (order.index(b) - order.index(a) - 1) % 6 + 1
 
 print(f"part 1: {total_distance}")
-print(f"part 2: (len(path) * 6) - 11")
+print(f"part 2: {(len(path) * 6) - 11}")
